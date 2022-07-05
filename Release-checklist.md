@@ -1,0 +1,9 @@
+- Make sure `CHANGES` is up to date on `main`, push, and check that CI passes.
+- `update-changes -R v2.X.0` and edit `CHANGES` into release notes:
+   - Collapse development entries
+   - Sort entries roughly by importance to users
+- `git push origin && git push origin v2.X.0`
+- Check that a new GitHub release gets created, including the expected artifacts.
+- Create a supplementary `-dev` tag in master: 
+  - `git tag -a v2.(X+1).0-dev -m "Start of 2.(X+1).0 development"` 
+  - `git push --tags`
